@@ -12,8 +12,8 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "vite": "^8.2.0",
-    "vitest": "^4.0.18"
+    "vite": "^8.4.1",
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "lucide": "^1.28.0"
